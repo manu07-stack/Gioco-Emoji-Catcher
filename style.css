@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #282c34;
+    color: white;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.game-container {
+    text-align: center;
+    position: relative;
+}
+
+#game-area {
+    width: 400px;
+    height: 500px;
+    border: 2px solid #61dafb;
+    position: relative;
+    background: #20232a;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#basket {
+    position: absolute;
+    bottom: 10px;
+    left: 175px;
+    font-size: 40px;
+    cursor: pointer;
+    transition: left 0.1s ease-out;
+}
+
+.emoji {
+    position: absolute;
+    font-size: 30px;
+}
+
+#score {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #61dafb;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
